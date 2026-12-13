@@ -1,0 +1,121 @@
+PREGUNTAS FRECUENTES - ORGANIZACIÓN DE SALUD X
+Última actualización: noviembre de 2026
+
+== DATOS DE LA ORGANIZACIÓN Y CONTACTO ==
+
+PREGUNTA: ¿Qué es la Organización de Salud X?
+RESPUESTA: La Organización de Salud X es la cobertura médica de la obra social del personal de la Empresa Y.
+
+PREGUNTA: ¿Dónde queda la sede central de la Organización de Salud X y en qué horario atiende?
+RESPUESTA: La sede central de la Organización de Salud X está en Av. Ejemplo 123, Ciudad Ejemplo. La atención en la sede central es de lunes a viernes de 9 a 17 horas.
+
+PREGUNTA: ¿Cuáles son los teléfonos de contacto de la Organización de Salud X y en qué horario atienden?
+RESPUESTA: Los teléfonos de la Organización de Salud X son 0800-111-1111 o 011-5555-0001, y atienden de lunes a viernes de 9 a 18 horas.
+
+PREGUNTA: ¿Cuál es la página web de la Organización de Salud X y cuál es el portal para beneficiarios?
+RESPUESTA: La página web de la Organización de Salud X es www.organizacion-x.example. El portal de acceso exclusivo para beneficiarios es portal.organizacion-x.example.
+
+PREGUNTA: ¿Cuál es la red de prestadores de la Organización de Salud X y a dónde llamo para una consulta administrativa las 24 horas?
+RESPUESTA: La red prestacional de la Organización de Salud X pertenece al Prestador de Salud X. Para consultas administrativas las 24 horas se puede llamar al Prestador de Salud X al 0800-222-2222.
+
+PREGUNTA: ¿A qué número llamo en una urgencia o emergencia?
+RESPUESTA: Los números de urgencias y emergencias de la Organización de Salud X son 0810-333-0000 o (011) 5555-0002. También figuran en el botón "Urgencias y emergencias" del portal.
+
+== ACCESO AL PORTAL DIGITAL ==
+
+PREGUNTA: ¿Cómo ingreso al portal de la Organización de Salud X?
+RESPUESTA: Se ingresa en portal.organizacion-x.example con el CUIL y la clave, y luego se aprieta el botón "Ingresar". El acceso es siempre para el titular de la obra social.
+
+PREGUNTA: Es la primera vez que ingreso al portal. ¿Cómo creo mi usuario?
+RESPUESTA: Quien no tiene usuario ni clave debe crear un usuario ingresando su CUIL. El sistema valida el mail que la Organización de Salud X ya tiene cargado en su base de datos. Si ese mail es incorrecto, hay que comunicarse al call center para cambiarlo y, una vez corregido, repetir el procedimiento en el portal.
+
+PREGUNTA: Olvidé mi clave del portal. ¿Qué hago?
+RESPUESTA: Si ya creó su usuario y no recuerda la clave, use el botón "No recuerdo mi clave". El sistema envía al mail registrado el acceso para generar una nueva clave.
+
+PREGUNTA: ¿Quién genera el acceso al portal? ¿Qué pasa si el grupo familiar tiene dos titulares?
+RESPUESTA: El acceso lo genera siempre el titular de la obra social. Si un grupo familiar tiene dos titulares porque hay una unificación, ingresan los dos titulares.
+
+PREGUNTA: En el portal me aparece una leyenda que dice que debo actualizar mis datos y los botones están desactivados. ¿Qué hago?
+RESPUESTA: Primero hay que actualizar los datos. Cada seis meses el titular debe actualizar sus datos de contacto, mail y domicilio, y también los de su grupo familiar. Una vez hecho esto se habilitan el resto de los botones del portal.
+
+== CREDENCIAL ==
+
+PREGUNTA: ¿Cómo veo mi credencial de la Organización de Salud X?
+RESPUESTA: En el portal, entrando al botón "Organización de Salud X" y luego a "Credencial". Allí se ven las credenciales del grupo familiar, con flechitas para pasar de un integrante a otro. La credencial muestra el plan, los datos de la persona, si es titular o familiar, la provincia y una referencia interna del sistema. Se puede instalar en el celular para verla aun sin conexión.
+
+PREGUNTA: ¿Cuándo vence la credencial y cómo me llega por mail?
+RESPUESTA: Las credenciales de la Organización de Salud X tienen una fecha de vencimiento de un mes. A principios de cada mes se envían por mail a cada beneficiario, titular y grupo familiar, para que la credencial esté disponible aunque el portal digital tenga una caída.
+
+== CARTILLA ==
+
+PREGUNTA: ¿Cómo busco un médico o prestador en la cartilla?
+RESPUESTA: En el portal, en el botón "Cartilla". Se elige la especialidad, la zona y la localidad, y se puede escribir el nombre de un prestador para buscar uno en particular. Al apretar "Buscar" se muestran 100 prestadores de la cantidad total disponible. Por el momento la cartilla no se puede descargar: se consulta online desde el usuario de cada beneficiario titular en el portal.
+
+== PLAN, COBERTURA, TURNOS Y REINTEGROS ==
+
+PREGUNTA: ¿Qué plan y qué cobertura tiene la Organización de Salud X?
+RESPUESTA: El plan de la Organización de Salud X es el Plan Médico Obligatorio. La cobertura es la que corresponde al Plan Médico Obligatorio.
+
+PREGUNTA: ¿Cómo pido un turno con un profesional?
+RESPUESTA: Los turnos con los profesionales se pueden pedir libremente entre los que figuran en la cartilla de la Organización de Salud X. La cartilla se consulta online desde el usuario de cada beneficiario titular en el portal.
+
+PREGUNTA: ¿La Organización de Salud X hace reintegros?
+RESPUESTA: No, la Organización de Salud X no realiza reintegros.
+
+== PEDIDOS MÉDICOS ==
+
+PREGUNTA: ¿Cuánto tiempo es válido un pedido médico o una receta?
+RESPUESTA: Cada pedido médico tiene una vigencia de 60 días desde la fecha de emisión. Cada receta médica tiene una vigencia de 30 días desde la fecha de emisión. En ambos casos el plazo incluye los períodos administrativos de autorización.
+
+PREGUNTA: ¿Cómo cargo un pedido médico en el portal?
+RESPUESTA: En el portal, entrar al botón "Pedidos médicos" y elegir "Cargar orden médica". Seleccionar en la lista al integrante del grupo familiar para el que se carga, elegir el tipo de orden, adjuntar la documentación que pide el sistema y apretar "Enviar". Los archivos se seleccionan de a uno y se agregan dentro del sistema. Al enviar, el portal muestra un mensaje indicando que el pedido médico fue enviado al Prestador de Salud X para su auditoría.
+
+PREGUNTA: Tengo dos estudios en el mismo pedido, por ejemplo un laboratorio y un electrocardiograma. ¿Cómo lo cargo?
+RESPUESTA: Se carga una orden médica por cada prestación. Si le piden un laboratorio y un electrocardiograma, debe cargar dos órdenes médicas distintas: una para el laboratorio y otra para el electrocardiograma.
+
+PREGUNTA: ¿Qué documentación me piden al cargar un pedido médico?
+RESPUESTA: Depende del tipo de orden que se elija. En cada tipo, el detalle de la documentación indica el máximo de archivos permitidos por cada ítem. Hay campos obligatorios. Por ejemplo, en cirugía son obligatorios el pedido médico y el resumen de historia clínica, y también se solicita el pedido médico del material y el resultado de los diagnósticos previos realizados.
+
+PREGUNTA: ¿Qué tipo de orden elijo al cargar un pedido médico?
+RESPUESTA: Las categorías sugeridas son Laboratorio, Diagnóstico por imágenes, Prácticas ambulatorias, Cirugía y Otras prácticas. Para hacerle llegar la documentación al Prestador de Salud X es indiferente el tipo de estudio que se elija, porque la carga es transparente, siempre que se haga una carga por cada pedido médico.
+
+PREGUNTA: ¿Qué estudios corresponden al tipo Laboratorio?
+RESPUESTA: Laboratorio incluye los análisis de fluidos biológicos (sangre, orina, saliva) que se procesan en un laboratorio de análisis clínicos: hematología (hemograma completo, coagulograma, plaquetas), bioquímica clínica (glucemia, urea, creatinina, perfil lipídico, hepatograma), inmunología y serología (HIV, hepatitis, enfermedades autoinmunes), endocrinología (hormonas tiroideas TSH, T3 y T4, cortisol, insulina) y microbiología (urocultivo, hisopados, coprocultivo).
+
+PREGUNTA: ¿Qué estudios corresponden al tipo Diagnóstico por imágenes?
+RESPUESTA: Diagnóstico por imágenes incluye las prácticas con tecnologías visuales (rayos X, imanes, ultrasonido) para ver el interior del cuerpo: radiología (radiografía de tórax, ósea o de columna), ecografía y ultrasonido (abdominal, renal, ginecológica, ecodoppler cardíaco o vascular), tomografía computada (TAC de cerebro, tórax o abdomen, con o sin contraste), resonancia magnética (cerebro, columna o articulaciones), mamografía y medicina nuclear (centellograma óseo o PET-CT).
+
+PREGUNTA: ¿Qué estudios corresponden al tipo Prácticas ambulatorias?
+RESPUESTA: Prácticas ambulatorias son estudios funcionales o procedimientos diagnósticos y terapéuticos que no requieren internación y que generalmente realiza un médico especialista en su consultorio: cardiología (electrocardiograma, ergometría, Holter de 24 hs, presurometría o MAPA), neurología (electroencefalograma, electromiograma), neumonología (espirometría), gastroenterología (endoscopía digestiva alta o colonoscopía, cuando son ambulatorias) y oftalmología u ORL (fondo de ojo, audiometría).
+
+PREGUNTA: ¿Qué prácticas corresponden al tipo Cirugía?
+RESPUESTA: Cirugía incluye las intervenciones que implican una acción quirúrgica, menor (ambulatoria) o mayor (con internación): cirugía mayor (apendicetomía, colecistectomía, reemplazo de cadera), cirugía menor o ambulatoria (extirpación de quistes sebáceos, biopsias cutáneas, reparación de hernias simples) y procedimientos invasivos (colocación de catéteres, bloqueos analgésicos radiculares).
+
+PREGUNTA: ¿Qué prácticas corresponden al tipo Otras prácticas?
+RESPUESTA: Otras prácticas agrupa lo que no encaja en las categorías anteriores, habitualmente tratamientos de rehabilitación o soporte: kinesiología y fisioterapia (sesiones de rehabilitación motriz o respiratoria), fonoaudiología (reeducación vocal o del lenguaje), psicología y psiquiatría (sesiones de psicoterapia) y nutrición (consultas de seguimiento alimentario).
+
+PREGUNTA: ¿Qué estados tienen los pedidos médicos que cargué?
+RESPUESTA: En el botón "Pedidos médicos" se ven los pedidos y recetas cargados, agrupados por estado. "Pendientes de procesar" significa que se cargó desde el portal pero el Prestador de Salud X todavía no hizo ninguna acción; ahí se puede ver el archivo, el número y el detalle de lo cargado. Luego están "Órdenes ambulatorias y sanatoriales", una clasificación propia del Prestador de Salud X en la que la Organización de Salud X no interviene, y "Órdenes de medicamentos".
+
+PREGUNTA: ¿Cuánto tarda la autorización de un pedido médico o una receta?
+RESPUESTA: El plazo máximo de autorización es de 10 días hábiles. Las cirugías son una excepción: tienen otros plazos, que se consultan al call center de la Organización de Salud X al 0800-111-1111 o al 011-5555-0001. El estado de un pedido o de una receta se puede seguir en el botón "Pedidos médicos" del portal.
+
+PREGUNTA: ¿Qué pasa si rechazan mi pedido médico?
+RESPUESTA: Si se rechaza un pedido, se envía el motivo del rechazo. Con ese motivo, hay que hablarlo con el médico o con quien corresponda para reemplazar o mejorar lo que haga falta.
+
+== RECETAS Y MEDICAMENTOS ==
+
+PREGUNTA: ¿Cómo cargo una receta médica en el portal?
+RESPUESTA: En el botón "Pedidos médicos" se elige "Cargar receta". Hay dos tipos de receta: Medicación y Medicación crónica. Cada receta médica tiene una vigencia de 30 días desde la fecha de emisión, incluidos los períodos administrativos de autorización.
+
+PREGUNTA: ¿Cómo se carga una receta de tipo Medicación?
+RESPUESTA: Toda la medicación con descuento del 40% debe ser autorizada; no incluye medicación de venta libre. Ante la duda, se carga y se espera la auditoría del Prestador de Salud X. Se carga una receta por vez: si hay varias, se cargan de a una y se aprieta "Enviar" en cada una. El estado se sigue en "Pedidos médicos", donde también se puede ver la receta cargada. Por el momento no existe manera de anular una receta cargada.
+
+PREGUNTA: ¿Qué cobertura tienen los medicamentos?
+RESPUESTA: Según la Resolución 310, la cobertura es del 40% para los medicamentos de uso habitual, del 70% para los destinados a patologías crónicas prevalentes que requieren el empleo permanente o recurrente de fármacos, y del 100% para los medicamentos detallados en la resolución, por ejemplo los oncológicos y los que se usan durante internaciones.
+
+PREGUNTA: ¿Cómo se carga una receta de Medicación crónica?
+RESPUESTA: En el tipo Medicación crónica aparece un desplegable de subtipo con las opciones oncológicos, crónicos, diabetes, discapacidad y VIH. Para oncológicos se piden la receta, el Formulario de Prescripción Oncológica (un PDF que provee la Organización de Salud X), el Consentimiento Informado Bilateral y otros documentos. Al enviar, el portal muestra un mensaje de que la receta fue enviada al Prestador de Salud X para su auditoría, y su estado se sigue en "Pedidos médicos".
+
+PREGUNTA: ¿Qué documentación piden para la medicación especial?
+RESPUESTA: Los formularios de medicación especial son: colitis ulcerosa, enfermedad de Crohn, esclerosis múltiple, espondilitis, hipertensión arterial pulmonar, hormona de crecimiento, artritis reumatoidea-psoriásica e inmunosupresores post-trasplante. En cada caso se pide la receta (obligatoria), el formulario (obligatorio) y el Consentimiento Informado Bilateral (obligatorio, si corresponde; máximo 5 archivos). También se puede agregar otra documentación en "Otros", con un máximo de 5 archivos.
